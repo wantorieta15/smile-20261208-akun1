@@ -7,9 +7,10 @@ Writes a single warm, witty sentence (max 280 characters) to
 import os
 
 ENTRY = (
-    "A stranger on the bus pointed at my untied shoelace, waited while "
-    "I knelt to tie it, then said, \"There, now the day can't trip you,\" "
-    "and for the first time in weeks I actually believed him."
+    "A stranger on the 7:40 bus pointed at my left shoelace, waited "
+    "while I knelt to tie it, then said, \"There, now the day can't "
+    "trip you,\" and for the first time in three weeks I actually "
+    "believed him."
 )
 
 
